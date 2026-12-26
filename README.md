@@ -12,9 +12,10 @@ B.S. in Information Science, UNC Greensboro (2024). I learn by building and docu
 ## Certifications & training
 | Item | Status |
 |---|---|
-| SANS Cyber Academy (SEC401) | In progress |
+| SANS Cyber Academy (SEC504 - Hacker Tools, Techniques, and Incident Handling) | In progress |
+| GIAC Certified Incident Handler (GCIH) | In progress, Expected 2/4/27 |
 | GIAC Foundational Cybersecurity Technologies (GFACT) | Earned: 7/30/26 |
-| GIAC Security Essentials (GSEC) | Studying, expected by: 10/25/26 |
+| GIAC Security Essentials (GSEC) | Earned: 10/25/26 |
 | WiCyS x SANS Security Training Scholarship CTF | Participated |
 
 ## Featured projects
@@ -31,5 +32,5 @@ B.S. in Information Science, UNC Greensboro (2024). I learn by building and docu
 - **Documentation:** write-ups with evidence, screenshots, and reproducible steps
 
 ## Currently working on
-- Preparing for the GSEC exam
+- Preparing for the GCIH exam
 - Adding more SOC-style investigations (log analysis, alert triage)
